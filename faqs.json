@@ -1,0 +1,155 @@
+{
+  "diabetes": {
+    "category": "Medical Condition",
+    "symptoms": "Frequent urination, excessive thirst, increased hunger, fatigue, blurred vision, slow wound healing.",
+    "treatment": "Insulin therapy, oral antidiabetic medicines, healthy diet, regular exercise, blood sugar monitoring.",
+    "advice": "Avoid sugary foods, maintain healthy weight, exercise daily, regular medical checkups."
+  },
+
+  "asthma": {
+    "category": "Respiratory Disease",
+    "symptoms": "Shortness of breath, wheezing, chest tightness, coughing especially at night.",
+    "treatment": "Inhalers, bronchodilators, corticosteroids, allergy medicines.",
+    "advice": "Avoid dust, smoke, cold air, and allergens. Use inhaler properly and exercise regularly."
+  },
+
+  "heart attack": {
+    "category": "Cardiovascular Disease",
+    "symptoms": "Chest pain, left arm pain, jaw pain, sweating, nausea, shortness of breath.",
+    "treatment": "Emergency medical care, clot-busting drugs, angioplasty, bypass surgery.",
+    "advice": "Maintain healthy diet, avoid smoking, exercise regularly, manage stress."
+  },
+
+  "high blood pressure": {
+    "category": "Medical Condition",
+    "symptoms": "Often no symptoms, headache, dizziness, blurred vision.",
+    "treatment": "Antihypertensive medicines, lifestyle changes.",
+    "advice": "Reduce salt intake, exercise daily, manage stress, regular BP monitoring."
+  },
+
+  "low blood pressure": {
+    "category": "Medical Condition",
+    "symptoms": "Dizziness, fainting, blurred vision, nausea.",
+    "treatment": "Fluids, medicines if severe.",
+    "advice": "Drink enough water, eat balanced meals, avoid standing suddenly."
+  },
+
+  "covid": {
+    "category": "Viral Infection",
+    "symptoms": "Fever, cough, sore throat, breathlessness, fatigue, loss of taste or smell.",
+    "treatment": "Rest, fluids, antiviral medicines, oxygen therapy if severe.",
+    "advice": "Wear mask, maintain hygiene, vaccination, avoid crowded places."
+  },
+
+  "malaria": {
+    "category": "Parasitic Disease",
+    "symptoms": "High fever, chills, sweating, headache, vomiting.",
+    "treatment": "Antimalarial drugs.",
+    "advice": "Use mosquito nets, repellents, avoid stagnant water."
+  },
+
+  "dengue": {
+    "category": "Viral Infection",
+    "symptoms": "High fever, severe headache, joint pain, rash, bleeding gums.",
+    "treatment": "Fluids, pain relievers, hospitalization if severe.",
+    "advice": "Prevent mosquito bites, drink fluids, rest properly."
+  },
+
+  "typhoid": {
+    "category": "Bacterial Infection",
+    "symptoms": "Prolonged fever, weakness, abdominal pain, headache, constipation or diarrhea.",
+    "treatment": "Antibiotics, fluids, rest.",
+    "advice": "Drink clean water, eat hygienic food, maintain cleanliness."
+  },
+
+  "tuberculosis": {
+    "category": "Bacterial Infection",
+    "symptoms": "Persistent cough, weight loss, fever, night sweats, blood in sputum.",
+    "treatment": "Long-term antibiotic therapy.",
+    "advice": "Complete full treatment, cover mouth while coughing, proper nutrition."
+  },
+
+  "anemia": {
+    "category": "Blood Disorder",
+    "symptoms": "Fatigue, weakness, pale skin, dizziness, shortness of breath.",
+    "treatment": "Iron supplements, vitamin B12, blood transfusion if severe.",
+    "advice": "Eat iron-rich foods like green vegetables, dates, and legumes."
+  },
+
+  "migraine": {
+    "category": "Neurological Disorder",
+    "symptoms": "Severe headache, nausea, vomiting, light sensitivity.",
+    "treatment": "Pain relievers, migraine-specific medications.",
+    "advice": "Avoid triggers, proper sleep, hydration."
+  },
+
+  "arthritis": {
+    "category": "Joint Disease",
+    "symptoms": "Joint pain, swelling, stiffness, reduced movement.",
+    "treatment": "Painkillers, physiotherapy, anti-inflammatory medicines.",
+    "advice": "Regular exercise, healthy weight, joint care."
+  },
+
+  "obesity": {
+    "category": "Lifestyle Disorder",
+    "symptoms": "Excess body fat, breathlessness, fatigue, joint pain.",
+    "treatment": "Diet control, exercise, behavioral therapy, medications.",
+    "advice": "Healthy eating, daily physical activity, avoid junk food."
+  },
+
+  "kidney stones": {
+    "category": "Urinary Disorder",
+    "symptoms": "Severe back pain, painful urination, nausea, blood in urine.",
+    "treatment": "Pain medicines, fluids, surgery if large stone.",
+    "advice": "Drink plenty of water, avoid excess salt and protein."
+  },
+
+  "food poisoning": {
+    "category": "Digestive Disorder",
+    "symptoms": "Vomiting, diarrhea, stomach cramps, fever.",
+    "treatment": "Fluids, oral rehydration solution, rest.",
+    "advice": "Eat fresh food, maintain hygiene, avoid stale food."
+  },
+
+  "dehydration": {
+    "category": "Medical Condition",
+    "symptoms": "Dry mouth, fatigue, dizziness, low urine output.",
+    "treatment": "Oral rehydration solution, IV fluids if severe.",
+    "advice": "Drink sufficient water, eat water-rich fruits."
+  },
+
+  "depression": {
+    "category": "Mental Health",
+    "symptoms": "Sadness, loss of interest, fatigue, sleep problems.",
+    "treatment": "Counseling, antidepressants, therapy.",
+    "advice": "Regular exercise, social interaction, stress management."
+  },
+
+  "anxiety": {
+    "category": "Mental Health",
+    "symptoms": "Nervousness, fast heartbeat, sweating, restlessness.",
+    "treatment": "Therapy, anti-anxiety medicines.",
+    "advice": "Meditation, breathing exercises, regular sleep."
+  },
+
+  "pneumonia": {
+    "category": "Respiratory Infection",
+    "symptoms": "Cough, fever, chest pain, difficulty breathing.",
+    "treatment": "Antibiotics, oxygen therapy.",
+    "advice": "Vaccination, hygiene, avoid cold exposure."
+  },
+
+  "fever": {
+    "category": "General Condition",
+    "symptoms": "High body temperature, chills, sweating.",
+    "treatment": "Paracetamol, fluids, rest.",
+    "advice": "Hydration, light diet, rest."
+  },
+
+  "back pain": {
+    "category": "Musculoskeletal Disorder",
+    "symptoms": "Pain in lower or upper back, stiffness.",
+    "treatment": "Painkillers, physiotherapy.",
+    "advice": "Proper posture, exercise, stretching."
+  }
+}

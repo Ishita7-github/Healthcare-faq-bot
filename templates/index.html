@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthcare-faq-bot</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #e6f0ff, #f7fbff);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .app-container {
+      width: 90%;
+      max-width: 900px;
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      padding: 25px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2b78ff;
+      margin-bottom: 20px;
+    }
+
+    .search-box {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .search-box input {
+      flex: 1;
+      padding: 12px 15px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .search-box button {
+      padding: 12px 25px;
+      border-radius: 10px;
+      border: none;
+      background: #2b78ff;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .search-box button:hover {
+      background: #1d5fd3;
+    }
+
+    .results {
+      margin-top: 20px;
+    }
+
+    .disease-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 20px 25px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      border-left: 6px solid #2b78ff;
+      margin-bottom: 15px;
+      animation: fadeIn 0.4s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(10px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .disease-title {
+      color: #2b78ff;
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .info-block {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    .label {
+      font-weight: 600;
+      color: #444;
+      display: block;
+    }
+
+    .value {
+      color: #555;
+      font-size: 15px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <h1>🩺 Healthcare Bot</h1>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Enter disease name (eg: diabetes, asthma, malaria)">
+      <button onclick="searchDisease()">Search</button>
+    </div>
+
+    <div class="results" id="results"></div>
+
+    <div class="footer">
+      AI Powered Medical Information System
+    </div>
+
+  </div>
+
+<script>
+async function searchDisease() {
+  const input = document.getElementById("searchInput").value.trim();
+  const results = document.getElementById("results");
+
+  if (!input) return;
+
+  results.innerHTML = "🔍 Fetching medical data...";
+
+  try {
+    const res = await fetch(`/search?q=${encodeURIComponent(input)}`);
+    const data = await res.json();
+
+    if (data.error) {
+      results.innerHTML = `<p style="color:red;">❌ ${data.error}</p>`;
+      return;
+    }
+
+    const d = data.data;
+
+    results.innerHTML = `
+      <div class="disease-card">
+        <div class="disease-title">🩺 ${data.disease}</div>
+
+        <div class="info-block">
+          <span class="label">Category:</span>
+          <span class="value">${d.category || "Not available"}</span>
+        </div>
+
+        <div class="info-block">
+          <span class="label">Symptoms:</span>
+          <span class="value">${d.symptoms || "Not available"}</span>
+        </div>
+
+        <div class="info-block">
+          <span class="label">Treatment:</span>
+          <span class="value">${d.treatment || "Not available"}</span>
+        </div>
+
+        <div class="info-block">
+          <span class="label">Health Advice:</span>
+          <span class="value">${d.health_advice || "Not available"}</span>
+        </div>
+
+        <div class="info-block">
+          <span class="label">Source:</span>
+          <span class="value">${data.source || "local"}</span>
+        </div>
+      </div>
+    `;
+
+  } catch (err) {
+    results.innerHTML = "<p style='color:red;'>❌ Server Error</p>";
+  }
+}
+</script>
+
+
+</body>
+</html>
