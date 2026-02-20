@@ -1,142 +1,106 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Healthcare-faq-bot</title>
-
+  <title>Healthcare Bot</title>
   <style>
     body {
-      margin: 0;
       font-family: "Segoe UI", sans-serif;
       background: linear-gradient(135deg, #e6f0ff, #f7fbff);
-      min-height: 100vh;
       display: flex;
-      align-items: center;
       justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
     }
 
-    .app-container {
-      width: 90%;
-      max-width: 900px;
-      background: #ffffff;
+    .app {
+      background: white;
+      padding: 30px;
       border-radius: 20px;
+      width: 90%;
+      max-width: 800px;
       box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-      padding: 25px;
     }
 
     h1 {
       text-align: center;
       color: #2b78ff;
-      margin-bottom: 20px;
     }
 
     .search-box {
       display: flex;
       gap: 10px;
-      margin-bottom: 20px;
+      margin-top: 20px;
     }
 
-    .search-box input {
+    input {
       flex: 1;
-      padding: 12px 15px;
+      padding: 12px;
       border-radius: 10px;
       border: 1px solid #ccc;
-      font-size: 16px;
-      outline: none;
     }
 
-    .search-box button {
-      padding: 12px 25px;
+    button {
+      padding: 12px 20px;
       border-radius: 10px;
       border: none;
       background: #2b78ff;
       color: white;
-      font-size: 16px;
       cursor: pointer;
-      transition: 0.3s;
     }
 
-    .search-box button:hover {
-      background: #1d5fd3;
-    }
-
-    .results {
-      margin-top: 20px;
-    }
-
-    .disease-card {
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 20px 25px;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-      border-left: 6px solid #2b78ff;
-      margin-bottom: 15px;
-      animation: fadeIn 0.4s ease-in-out;
-    }
-
-    @keyframes fadeIn {
-      from {opacity: 0; transform: translateY(10px);}
-      to {opacity: 1; transform: translateY(0);}
-    }
-
-    .disease-title {
-      color: #2b78ff;
-      font-size: 22px;
-      font-weight: 600;
-      margin-bottom: 10px;
-    }
-
-    .info-block {
-      margin-bottom: 8px;
-      line-height: 1.6;
-    }
-
-    .label {
-      font-weight: 600;
-      color: #444;
-      display: block;
-    }
-
-    .value {
-      color: #555;
-      font-size: 15px;
-    }
-
-    .footer {
-      text-align: center;
-      margin-top: 15px;
-      font-size: 13px;
+    .info {
+      font-size: 14px;
       color: #777;
+      margin-top: 10px;
+    }
+
+    .card {
+      margin-top: 20px;
+      padding: 20px;
+      border-left: 6px solid #2b78ff;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+      border-radius: 15px;
     }
   </style>
 </head>
 
 <body>
+<div class="app">
+  <h1>🩺 Healthcare Bot</h1>
 
-  <div class="app-container">
-
-    <h1>🩺 Healthcare Bot</h1>
-
-    <div class="search-box">
-      <input type="text" id="searchInput" placeholder="Enter disease name (eg: diabetes, asthma, malaria)">
-      <button onclick="searchDisease()">Search</button>
-    </div>
-
-    <div class="results" id="results"></div>
-
-    <div class="footer">
-      AI Powered Medical Information System
-    </div>
-
+  <div class="search-box">
+    <input id="searchInput" placeholder="Enter disease (e.g., Type 2 Diabetes)">
+    <button onclick="searchDisease()">Search</button>
   </div>
 
+  <div class="info">
+    ⚠️ Please enter a specific disease name (e.g., Lung Cancer, Type 2 Diabetes). Avoid broad terms like "cancer".
+  </div>
+
+  <div id="results"></div>
+</div>
+
 <script>
+
+function isTooBroad(term) {
+  const broad = ["cancer", "infection", "virus", "disease"];
+  return broad.includes(term.toLowerCase());
+}
+
 async function searchDisease() {
+
   const input = document.getElementById("searchInput").value.trim();
   const results = document.getElementById("results");
 
   if (!input) return;
+
+  if (isTooBroad(input)) {
+    results.innerHTML = `<p style="color:orange;">
+    ⚠️ "${input}" is too broad. Please specify type (e.g., Lung Cancer).
+    </p>`;
+    return;
+  }
 
   results.innerHTML = "🔍 Fetching medical data...";
 
@@ -149,45 +113,23 @@ async function searchDisease() {
       return;
     }
 
-    const d = data.data;
-
     results.innerHTML = `
-      <div class="disease-card">
-        <div class="disease-title">🩺 ${data.disease}</div>
-
-        <div class="info-block">
-          <span class="label">Category:</span>
-          <span class="value">${d.category || "Not available"}</span>
-        </div>
-
-        <div class="info-block">
-          <span class="label">Symptoms:</span>
-          <span class="value">${d.symptoms || "Not available"}</span>
-        </div>
-
-        <div class="info-block">
-          <span class="label">Treatment:</span>
-          <span class="value">${d.treatment || "Not available"}</span>
-        </div>
-
-        <div class="info-block">
-          <span class="label">Health Advice:</span>
-          <span class="value">${d.health_advice || "Not available"}</span>
-        </div>
-
-        <div class="info-block">
-          <span class="label">Source:</span>
-          <span class="value">${data.source || "local"}</span>
-        </div>
+      <div class="card">
+        <h2>${data.disease}</h2>
+        <p><strong>Category:</strong> ${data.data.category}</p>
+        <p><strong>Symptoms:</strong> ${data.data.symptoms}</p>
+        <p><strong>Treatment:</strong> ${data.data.treatment}</p>
+        <p><strong>Health Advice:</strong> ${data.data.health_advice}</p>
+        <p><strong>Source:</strong> ${data.source}</p>
       </div>
     `;
 
-  } catch (err) {
-    results.innerHTML = "<p style='color:red;'>❌ Server Error</p>";
+  } catch {
+    results.innerHTML = `<p style="color:red;">❌ Server Error</p>`;
   }
 }
-</script>
 
+</script>
 
 </body>
 </html>

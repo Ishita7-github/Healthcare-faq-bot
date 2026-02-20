@@ -1,10 +1,21 @@
 # Healthcare FAQ Bot — MVP
 
-Simple Flask app that searches a JSON FAQ database with fuzzy matching.
+A simple Flask-based web app that fetches disease information from PubMed (NCBI) and displays structured medical data.
 
-## Run locally
-1. python -m venv venv
-2. source venv/bin/activate   # or venv\Scripts\activate on Windows
-3. pip install -r requirements.txt
-4. python app.py
-5. Open http://127.0.0.1:5000
+## Features
+-Search any disease
+-Filters human studies
+-Shows:
+   1.Symptoms
+   2.Treatment
+   3.Health Advice
+-Clean and responsive UI
+
+## Installation
+1.git clone <repo-link>
+2.cd Healthcare-faq-bot
+3.python -m venv venv
+4.venv\Scripts\activate   # Windows
+5.pip install -r requirements.txt
+6.python app.py
+7. Open http://127.0.0.1:5000

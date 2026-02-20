@@ -1,155 +1,242 @@
 {
-  "diabetes": {
-    "category": "Medical Condition",
-    "symptoms": "Frequent urination, excessive thirst, increased hunger, fatigue, blurred vision, slow wound healing.",
-    "treatment": "Insulin therapy, oral antidiabetic medicines, healthy diet, regular exercise, blood sugar monitoring.",
-    "advice": "Avoid sugary foods, maintain healthy weight, exercise daily, regular medical checkups."
-  },
-
-  "asthma": {
-    "category": "Respiratory Disease",
-    "symptoms": "Shortness of breath, wheezing, chest tightness, coughing especially at night.",
-    "treatment": "Inhalers, bronchodilators, corticosteroids, allergy medicines.",
-    "advice": "Avoid dust, smoke, cold air, and allergens. Use inhaler properly and exercise regularly."
-  },
-
-  "heart attack": {
-    "category": "Cardiovascular Disease",
-    "symptoms": "Chest pain, left arm pain, jaw pain, sweating, nausea, shortness of breath.",
-    "treatment": "Emergency medical care, clot-busting drugs, angioplasty, bypass surgery.",
-    "advice": "Maintain healthy diet, avoid smoking, exercise regularly, manage stress."
-  },
-
-  "high blood pressure": {
-    "category": "Medical Condition",
-    "symptoms": "Often no symptoms, headache, dizziness, blurred vision.",
-    "treatment": "Antihypertensive medicines, lifestyle changes.",
-    "advice": "Reduce salt intake, exercise daily, manage stress, regular BP monitoring."
-  },
-
-  "low blood pressure": {
-    "category": "Medical Condition",
-    "symptoms": "Dizziness, fainting, blurred vision, nausea.",
-    "treatment": "Fluids, medicines if severe.",
-    "advice": "Drink enough water, eat balanced meals, avoid standing suddenly."
-  },
-
-  "covid": {
-    "category": "Viral Infection",
-    "symptoms": "Fever, cough, sore throat, breathlessness, fatigue, loss of taste or smell.",
-    "treatment": "Rest, fluids, antiviral medicines, oxygen therapy if severe.",
-    "advice": "Wear mask, maintain hygiene, vaccination, avoid crowded places."
-  },
-
-  "malaria": {
-    "category": "Parasitic Disease",
-    "symptoms": "High fever, chills, sweating, headache, vomiting.",
-    "treatment": "Antimalarial drugs.",
-    "advice": "Use mosquito nets, repellents, avoid stagnant water."
-  },
-
-  "dengue": {
-    "category": "Viral Infection",
-    "symptoms": "High fever, severe headache, joint pain, rash, bleeding gums.",
-    "treatment": "Fluids, pain relievers, hospitalization if severe.",
-    "advice": "Prevent mosquito bites, drink fluids, rest properly."
-  },
-
-  "typhoid": {
-    "category": "Bacterial Infection",
-    "symptoms": "Prolonged fever, weakness, abdominal pain, headache, constipation or diarrhea.",
-    "treatment": "Antibiotics, fluids, rest.",
-    "advice": "Drink clean water, eat hygienic food, maintain cleanliness."
-  },
-
-  "tuberculosis": {
-    "category": "Bacterial Infection",
-    "symptoms": "Persistent cough, weight loss, fever, night sweats, blood in sputum.",
-    "treatment": "Long-term antibiotic therapy.",
-    "advice": "Complete full treatment, cover mouth while coughing, proper nutrition."
-  },
-
-  "anemia": {
-    "category": "Blood Disorder",
-    "symptoms": "Fatigue, weakness, pale skin, dizziness, shortness of breath.",
-    "treatment": "Iron supplements, vitamin B12, blood transfusion if severe.",
-    "advice": "Eat iron-rich foods like green vegetables, dates, and legumes."
-  },
-
-  "migraine": {
-    "category": "Neurological Disorder",
-    "symptoms": "Severe headache, nausea, vomiting, light sensitivity.",
-    "treatment": "Pain relievers, migraine-specific medications.",
-    "advice": "Avoid triggers, proper sleep, hydration."
-  },
-
-  "arthritis": {
-    "category": "Joint Disease",
-    "symptoms": "Joint pain, swelling, stiffness, reduced movement.",
-    "treatment": "Painkillers, physiotherapy, anti-inflammatory medicines.",
-    "advice": "Regular exercise, healthy weight, joint care."
-  },
-
-  "obesity": {
-    "category": "Lifestyle Disorder",
-    "symptoms": "Excess body fat, breathlessness, fatigue, joint pain.",
-    "treatment": "Diet control, exercise, behavioral therapy, medications.",
-    "advice": "Healthy eating, daily physical activity, avoid junk food."
-  },
-
-  "kidney stones": {
-    "category": "Urinary Disorder",
-    "symptoms": "Severe back pain, painful urination, nausea, blood in urine.",
-    "treatment": "Pain medicines, fluids, surgery if large stone.",
-    "advice": "Drink plenty of water, avoid excess salt and protein."
-  },
-
-  "food poisoning": {
-    "category": "Digestive Disorder",
-    "symptoms": "Vomiting, diarrhea, stomach cramps, fever.",
-    "treatment": "Fluids, oral rehydration solution, rest.",
-    "advice": "Eat fresh food, maintain hygiene, avoid stale food."
-  },
-
-  "dehydration": {
-    "category": "Medical Condition",
-    "symptoms": "Dry mouth, fatigue, dizziness, low urine output.",
-    "treatment": "Oral rehydration solution, IV fluids if severe.",
-    "advice": "Drink sufficient water, eat water-rich fruits."
-  },
-
-  "depression": {
-    "category": "Mental Health",
-    "symptoms": "Sadness, loss of interest, fatigue, sleep problems.",
-    "treatment": "Counseling, antidepressants, therapy.",
-    "advice": "Regular exercise, social interaction, stress management."
-  },
-
-  "anxiety": {
-    "category": "Mental Health",
-    "symptoms": "Nervousness, fast heartbeat, sweating, restlessness.",
-    "treatment": "Therapy, anti-anxiety medicines.",
-    "advice": "Meditation, breathing exercises, regular sleep."
-  },
-
-  "pneumonia": {
-    "category": "Respiratory Infection",
-    "symptoms": "Cough, fever, chest pain, difficulty breathing.",
-    "treatment": "Antibiotics, oxygen therapy.",
-    "advice": "Vaccination, hygiene, avoid cold exposure."
-  },
-
-  "fever": {
-    "category": "General Condition",
-    "symptoms": "High body temperature, chills, sweating.",
-    "treatment": "Paracetamol, fluids, rest.",
-    "advice": "Hydration, light diet, rest."
-  },
-
-  "back pain": {
-    "category": "Musculoskeletal Disorder",
-    "symptoms": "Pain in lower or upper back, stiffness.",
-    "treatment": "Painkillers, physiotherapy.",
-    "advice": "Proper posture, exercise, stretching."
-  }
+    "diabetes": {
+        "category": "Medical Condition",
+        "symptoms": "Frequent urination, excessive thirst, increased hunger, fatigue, blurred vision, slow wound healing.",
+        "treatment": "Insulin therapy, oral antidiabetic medicines, healthy diet, regular exercise, blood sugar monitoring.",
+        "advice": "Avoid sugary foods, maintain healthy weight, exercise daily, regular medical checkups."
+    },
+    "asthma": {
+        "category": "Medical Condition",
+        "symptoms": "Symptoms vary.",
+        "causes": "Multiple biological and environmental factors may contribute.",
+        "treatment": "Treatment depends on clinical evaluation and severity.",
+        "advice": "Consult a certified healthcare professional.",
+        "recommended_specialist": "Pulmonologist",
+        "mesh_terms": [
+            "Child",
+            "Receptors, Aryl Hydrocarbon",
+            "Wildfires",
+            "Humans",
+            "Airway Remodeling",
+            "Fibroblasts",
+            "Animals",
+            "Particulate Matter",
+            "Environmental Exposure",
+            "Asthma",
+            "Extracellular Matrix",
+            "Signal Transduction",
+            "Climate Change",
+            "Lung Diseases",
+            "Smoke"
+        ],
+        "last_updated": "2026-02-11 17:57:12"
+    },
+    "heart attack": {
+        "category": "Medical Condition",
+        "symptoms": "sweating, shortness of breath., jaw pain, hypertension, left arm pain, nausea, Chest pain",
+        "causes": "Multiple biological and environmental factors may contribute.",
+        "treatment": "Treatment depends on severity and clinical diagnosis.",
+        "advice": "Consult a healthcare professional for proper guidance.",
+        "last_updated": "2026-02-11 17:48:04"
+    },
+    "high blood pressure": {
+        "category": "Medical Condition",
+        "symptoms": "Often no symptoms, headache, dizziness, blurred vision.",
+        "treatment": "Antihypertensive medicines, lifestyle changes.",
+        "advice": "Reduce salt intake, exercise daily, manage stress, regular BP monitoring."
+    },
+    "low blood pressure": {
+        "category": "Medical Condition",
+        "symptoms": "Dizziness, fainting, blurred vision, nausea.",
+        "treatment": "Fluids, medicines if severe.",
+        "advice": "Drink enough water, eat balanced meals, avoid standing suddenly."
+    },
+    "covid": {
+        "category": "Medical Condition",
+        "symptoms": "Fever, fatigue, loss of taste or smell., inflammation, sore throat, cough, infection, breathlessness",
+        "causes": "Multiple biological and environmental factors may contribute.",
+        "treatment": "Treatment depends on severity and clinical diagnosis.",
+        "advice": "Consult a healthcare professional for proper guidance.",
+        "last_updated": "2026-02-11 17:44:33"
+    },
+    "malaria": {
+        "category": "Parasitic Disease",
+        "symptoms": "High fever, chills, sweating, headache, vomiting.",
+        "treatment": "Antimalarial drugs.",
+        "advice": "Use mosquito nets, repellents, avoid stagnant water."
+    },
+    "dengue": {
+        "category": "Viral Infection",
+        "symptoms": "High fever, severe headache, joint pain, rash, bleeding gums.",
+        "treatment": "Fluids, pain relievers, hospitalization if severe.",
+        "advice": "Prevent mosquito bites, drink fluids, rest properly."
+    },
+    "typhoid": {
+        "category": "Bacterial Infection",
+        "symptoms": "Prolonged fever, weakness, abdominal pain, headache, constipation or diarrhea.",
+        "treatment": "Antibiotics, fluids, rest.",
+        "advice": "Drink clean water, eat hygienic food, maintain cleanliness."
+    },
+    "tuberculosis": {
+        "category": "Bacterial Infection",
+        "symptoms": "Persistent cough, weight loss, fever, night sweats, blood in sputum.",
+        "treatment": "Long-term antibiotic therapy.",
+        "advice": "Complete full treatment, cover mouth while coughing, proper nutrition."
+    },
+    "anemia": {
+        "category": "Blood Disorder",
+        "symptoms": "Fatigue, weakness, pale skin, dizziness, shortness of breath.",
+        "treatment": "Iron supplements, vitamin B12, blood transfusion if severe.",
+        "advice": "Eat iron-rich foods like green vegetables, dates, and legumes."
+    },
+    "migraine": {
+        "category": "Neurological Disorder",
+        "symptoms": "Severe headache, nausea, vomiting, light sensitivity.",
+        "treatment": "Pain relievers, migraine-specific medications.",
+        "advice": "Avoid triggers, proper sleep, hydration."
+    },
+    "arthritis": {
+        "category": "Joint Disease",
+        "symptoms": "Joint pain, swelling, stiffness, reduced movement.",
+        "treatment": "Painkillers, physiotherapy, anti-inflammatory medicines.",
+        "advice": "Regular exercise, healthy weight, joint care."
+    },
+    "obesity": {
+        "category": "Lifestyle Disorder",
+        "symptoms": "Excess body fat, breathlessness, fatigue, joint pain.",
+        "treatment": "Diet control, exercise, behavioral therapy, medications.",
+        "advice": "Healthy eating, daily physical activity, avoid junk food."
+    },
+    "kidney stones": {
+        "category": "Urinary Disorder",
+        "symptoms": "Severe back pain, painful urination, nausea, blood in urine.",
+        "treatment": "Pain medicines, fluids, surgery if large stone.",
+        "advice": "Drink plenty of water, avoid excess salt and protein."
+    },
+    "food poisoning": {
+        "category": "Digestive Disorder",
+        "symptoms": "Vomiting, diarrhea, stomach cramps, fever.",
+        "treatment": "Fluids, oral rehydration solution, rest.",
+        "advice": "Eat fresh food, maintain hygiene, avoid stale food."
+    },
+    "dehydration": {
+        "category": "Medical Condition",
+        "symptoms": "Dry mouth, fatigue, dizziness, low urine output.",
+        "treatment": "Oral rehydration solution, IV fluids if severe.",
+        "advice": "Drink sufficient water, eat water-rich fruits."
+    },
+    "depression": {
+        "category": "Mental Health",
+        "symptoms": "Sadness, loss of interest, fatigue, sleep problems.",
+        "treatment": "Counseling, antidepressants, therapy.",
+        "advice": "Regular exercise, social interaction, stress management."
+    },
+    "anxiety": {
+        "category": "Mental Health",
+        "symptoms": "Nervousness, fast heartbeat, sweating, restlessness.",
+        "treatment": "Therapy, anti-anxiety medicines.",
+        "advice": "Meditation, breathing exercises, regular sleep."
+    },
+    "pneumonia": {
+        "category": "Respiratory Infection",
+        "symptoms": "Cough, fever, chest pain, difficulty breathing.",
+        "treatment": "Antibiotics, oxygen therapy.",
+        "advice": "Vaccination, hygiene, avoid cold exposure."
+    },
+    "fever": {
+        "category": "General Condition",
+        "symptoms": "High body temperature, chills, sweating.",
+        "treatment": "Paracetamol, fluids, rest.",
+        "advice": "Hydration, light diet, rest."
+    },
+    "back pain": {
+        "summary": "**Category:** Musculoskeletal and Inflammatory Spinal Disorders (including Nonspecific Low Back Pain, Spondyloarthritis, Lumbar Disc Herniation, and Atlantoaxial Osteoarthritis).\n\n**Symptoms:**\n*   **Mechanical/Degenerative:** Pain in the low back, upper neck, occiput (back of head), or behind the ear; reduced range of motion; and pain exacerbated by neck rotation or lateral flexion.\n*   **Inflammatory:** Prolonged morning stiffness; joint swelling; dactylitis (sausage-like swelling of digits); and enthesitis (tendon inflammation).\n*   **Systemic/Associated:** Potential links to psoriasis, uveitis (eye inflammation), and inflammatory bowel disease (Crohn\u2019s or ulcerative colitis).\n*   **Psychological:** Fear-avoidance beliefs, kinesiophobia (fear of movement), and catastrophizing.\n\n**Causes:**\n*   **Nonspecific:** 90% of low back pain cases lack a singular identifiable structural cause.\n*   **Structural/Mechanical:** Intervertebral disc herniation and primary atlantoaxial (C1-C2) lateral mass arthritis (joint space narrowing, osteophytes).\n*   **Inflammatory/Genetic:** Axial and peripheral spondyloarthritis, often linked to family history.\n*   **Biological/Microbial:** Potential \"gut-spine axis\" involvement where gut dysbiosis or local bacterial colonization (e.g., *Cutibacterium acnes*) influences disc degeneration and immune responses.\n\n**Treatment:**\n*   **Conservative Care:** Physical therapy, manual therapy (manipulations, mobilizations, soft tissue relaxation), and lifestyle modifications.\n*   **Pharmacological:** Nonsteroidal anti-inflammatory drugs (NSAIDs) and corticosteroid injections.\n*   **Supportive Measures:** Soft collars for cervical issues and addressing psychological factors to reduce disability.\n*   **Surgical:** Interventions such as posterior fusion for refractory atlantoaxial osteoarthritis or procedures for persistent disc herniation.\n*   **Emerging:** Microbiome-targeted therapies and strategies to harness intrinsic immune-mediated disc resorption.\n\n**Prevention:**\n*   **Early Screening:** Utilizing updated inflammatory screening protocols to identify spondyloarthritis early and prevent disease progression.\n*   **Psychosocial Management:** Addressing fear-avoidance and socioeconomic barriers to care to reduce the risk of chronic disability.\n*   **Health Maintenance:** Managing gut health (suggested by microbiome research) and maintaining physical activity to support spinal health.\n\n**Recommended Specialist:**\n*   **Physiotherapist:** For manual therapy and conservative rehabilitation.\n*   **Rheumatologist:** For suspected inflammatory conditions (Spondyloarthritis).\n*   **Orthopedic Surgeon / Neurosurgeon:** For structural issues requiring surgical consultation (Disc herniation or C1-C2 arthritis).\n*   **Physiatrist (Physical Medicine and Rehabilitation):** For comprehensive non-surgical management of chronic back pain.\n\n***\n\n*Disclaimer: This information is for informational purposes only and does not constitute medical advice, diagnosis, or treatment. Always seek the advice of a qualified healthcare provider with any questions regarding a medical condition.*",
+        "last_updated": "2026-02-11 19:23:01"
+    },
+    "cancer": {
+        "summary": "```json\n{\n  \"category\": \"Oncology (Prostate Cancer and Head and Neck Cancer)\",\n  \"symptoms\": \"Iron deficiency anemia, gastrointestinal bleeding, biochemical recurrence, deep tissue invasion, and regional nodal metastasis.\",\n  \"causes\": \"Genomic biomarkers, high-risk localized disease factors, and complications from antiplatelet or anticoagulant therapy in comorbid patients.\",\n  \"treatment\": \"Systemic therapy, radiopharmaceutical therapy, treatment escalation, lifestyle interventions, and individualized management based on risk-stratification.\",\n  \"prevention\": \"Lifestyle interventions to optimize survivorship and biomarker-based risk assessment for early detection and management.\",\n  \"recommended_specialist\": \"Oncologist, Urologist, Radiologist, Gastroenterologist, and Head and Neck Surgeon.\"\n}\n```",
+        "last_updated": "2026-02-11 19:27:41"
+    },
+    "heart dease": {
+        "category": "Medical Condition",
+        "symptoms": "Takayasu arteritis is a common cause of renovascular hypertension in India. Sensitization to infective agents, particularly mycobacterium tuberculosis or autoimmune disturbances have been incriminated in its pathogenesis. Twenty patients of Takayasu arteritis along with groups of normal individuals, patients of essential hypertension, autoimmune disorders, tuberculosis, and healthy tuberculin reac...",
+        "treatment": "Consult a healthcare professional for diagnosis and treatment.",
+        "advice": "Seek medical consultation for proper medical advice."
+    },
+    "causes  diabet": {
+        "category": "Medical Condition",
+        "symptoms": "Symptoms vary depending on condition.",
+        "treatment": "Treatment varies depending on severity and medical evaluation.",
+        "advice": "Consult a healthcare professional for proper diagnosis and care."
+    },
+    "diabet": {
+        "category": "Medical Condition",
+        "symptoms": "Symptoms vary depending on condition.",
+        "treatment": "Treatment varies depending on severity and medical evaluation.",
+        "advice": "Consult a healthcare professional for proper diagnosis and care."
+    },
+    "health   back pain": {
+        "category": "Medical Condition",
+        "symptoms": "swelling, pain",
+        "treatment": "Treatment varies depending on severity and medical evaluation.",
+        "advice": "Consult a healthcare professional for proper diagnosis and care."
+    },
+    "fracture": {
+        "category": "Medical Condition",
+        "symptoms": "pain",
+        "treatment": "Treatment varies depending on severity and medical evaluation.",
+        "advice": "Consult a healthcare professional for proper diagnosis and care."
+    },
+    "lupus": {
+        "category": "Medical Condition",
+        "symptoms": "pain, inflammation",
+        "causes": "Multiple biological and environmental factors may contribute.",
+        "treatment": "Treatment depends on severity and clinical diagnosis.",
+        "advice": "Consult a healthcare professional for proper guidance.",
+        "last_updated": "2026-02-11 17:46:57"
+    },
+    "alzheimer": {
+        "category": "Medical Condition",
+        "symptoms": "infection, inflammation",
+        "causes": "Multiple biological and environmental factors may contribute.",
+        "treatment": "Treatment depends on severity and clinical diagnosis.",
+        "advice": "Consult a healthcare professional for proper guidance.",
+        "last_updated": "2026-02-11 17:47:32"
+    },
+    "migrain": {
+        "category": "Medical Condition",
+        "symptoms": "pain, headache, inflammation",
+        "causes": "Multiple biological and environmental factors may contribute.",
+        "treatment": "Treatment depends on severity and clinical diagnosis.",
+        "advice": "Consult a healthcare professional for proper guidance.",
+        "last_updated": "2026-02-11 17:48:33"
+    },
+    "signs  pneumonia": {
+        "category": "Medical Condition",
+        "symptoms": "infection, cough",
+        "causes": "Multiple biological and environmental factors may contribute.",
+        "treatment": "Treatment depends on severity and clinical diagnosis.",
+        "advice": "Consult a healthcare professional for proper guidance.",
+        "last_updated": "2026-02-11 17:49:05"
+    },
+    "kidney failure": {
+        "category": "Medical Condition",
+        "symptoms": "hypertension, swelling",
+        "causes": "Multiple biological and environmental factors may contribute.",
+        "treatment": "Treatment depends on severity and clinical diagnosis.",
+        "advice": "Consult a healthcare professional for proper guidance.",
+        "last_updated": "2026-02-11 17:49:35"
+    },
+    "s asthma": {
+        "category": "Medical Condition",
+        "symptoms": "hypertension, breathlessness",
+        "causes": "Multiple biological and environmental factors may contribute.",
+        "treatment": "Treatment depends on severity and clinical diagnosis.",
+        "advice": "Consult a healthcare professional for proper guidance.",
+        "last_updated": "2026-02-11 17:50:03"
+    },
+    "diabetic": {
+        "summary": "It looks like you've provided an ellipsis (...). \n\nIs there a specific topic you'd like to discuss, a question you'd like to ask, or perhaps a text you'd like me to complete or analyze? Please let me know how I can help!",
+        "last_updated": "2026-02-11 19:38:27"
+    }
 }
